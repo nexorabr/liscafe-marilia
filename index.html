@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lis Café · Marília</title>
+<meta name="description" content="Lis Café, cafeteria no centro de Marília. Café coado, croissant, bolo de mirtilo e um ambiente para ficar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--navy:#14213d;--navy2:#0d1730;--mostarda:#d9a21b;--choc:#5a3a1e;--azulej:#c9d6e6;--creme:#f5ede0;--tx:#1d1a16;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Instrument Sans',system-ui,sans-serif;background:var(--creme);color:var(--tx);line-height:1.55;font-size:17px;padding-bottom:84px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:700;line-height:1.05;letter-spacing:-.01em}
+a{color:inherit}
+.w{width:min(1120px,100% - 2*var(--m));margin-inline:auto}
+section{padding:72px 0}
+.chev{height:28px;background-color:var(--choc);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='28'%3E%3Cpath d='M0 14L14 0l14 14L42 0l14 14v14L42 14 28 28 14 14 0 28z' fill='%23d9a21b'/%3E%3C/svg%3E");background-size:56px 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font:600 16px 'Instrument Sans';text-decoration:none;border:2px solid var(--mostarda);background:var(--mostarda);color:var(--navy2);border-radius:4px}
+.btn.o{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.eyebrow{font:600 13px 'Instrument Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--choc)}
+.dark .eyebrow{color:var(--mostarda)}
+/* topo */
+.top{background:var(--navy);color:#fff;padding:0}
+.top .w{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.top .foto{margin-inline:calc(-1*var(--m));aspect-ratio:4/4.2;overflow:hidden}
+.top .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.top .txt{padding:36px 0 56px}
+.top .lis{font:italic 500 20px 'Fraunces';color:var(--mostarda);margin-bottom:10px}
+.top h1{font-size:clamp(42px,12vw,86px);margin-bottom:18px}
+.top h1 em{color:var(--mostarda);font-style:italic;font-weight:500}
+.top p.l{color:#d8dff0;max-width:34em;margin-bottom:26px}
+.top .bt{display:flex;flex-direction:column;gap:12px}
+.top .sel{margin-top:26px;font-size:14px;color:#aab6d3}
+.top .sel b{color:#fff}
+@media(min-width:860px){.top .w{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);min-height:760px}.top .txt{padding:88px 56px 88px 0;align-self:center}.top .foto{margin:0 calc(-1*var(--m)) 0 0;aspect-ratio:auto;height:100%;order:2}.top .txt{order:1}.top .bt{flex-direction:row}}
+/* frase */
+.casa{background:var(--creme);position:relative;text-align:center}
+.casa p.fr{font:500 clamp(28px,7vw,52px)/1.18 'Fraunces',serif;max-width:19em;margin:18px auto 0;color:var(--navy)}
+.casa .azul{width:min(560px,100%);margin:40px auto 0;aspect-ratio:16/10;border:10px solid var(--navy);overflow:hidden}
+.casa .azul img{width:100%;height:100%;object-fit:cover}
+/* cardápio */
+.card-s{background:var(--azulej)}
+.card-s h2{font-size:clamp(34px,9vw,60px);margin:10px 0 12px;color:var(--navy)}
+.card-s .sub{max-width:34em;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.it{background:var(--creme);border:2px solid var(--navy);display:flex;flex-direction:column;min-width:0}
+.it .pic{aspect-ratio:4/5;overflow:hidden}
+.it .pic img{width:100%;height:100%;object-fit:cover}
+.it .b{padding:14px 14px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.it .n{font:700 12px 'Instrument Sans';color:var(--choc);letter-spacing:.14em}
+.it h3{font-size:22px;color:var(--navy)}
+.it p{font-size:14.5px;line-height:1.45;flex:1}
+.it .btn{min-height:46px;padding:0 14px;font-size:14.5px;background:var(--navy);border-color:var(--navy);color:#fff}
+.it.larg{grid-column:1/-1}
+.it.larg .pic{aspect-ratio:16/11}
+@media(min-width:860px){.grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}.it{grid-column:span 2}.it.larg{grid-column:span 3}.it.larg .pic{aspect-ratio:4/3}.it:nth-child(4){grid-column:span 3}}
+/* nota */
+.nota{background:var(--mostarda);color:var(--navy2);padding:44px 0;text-align:center}
+.nota b{font:700 clamp(56px,16vw,110px)/1 'Fraunces',serif;display:block}
+.nota span{font-weight:600;letter-spacing:.04em}
+/* sala */
+.dark{background:var(--navy);color:#fff}
+.sala h2{font-size:clamp(34px,9vw,60px);margin:10px 0 16px}
+.sala .l{color:#d8dff0;max-width:34em}
+.sala .duo{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:36px}
+.sala figure{position:relative}
+.sala figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.sala figcaption{font:italic 500 17px 'Fraunces';padding:10px 0 0;color:var(--mostarda)}
+@media(min-width:860px){.sala .duo{grid-template-columns:repeat(3,minmax(0,1fr))}.sala figure:nth-child(2){margin-top:48px}}
+.pisoband{height:150px;overflow:hidden}.pisoband img{width:100%;height:100%;object-fit:cover}
+/* galeria */
+.gal h2{font-size:clamp(32px,8vw,54px);margin:10px 0 28px;color:var(--navy)}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gg img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+.gg .t{grid-column:1/-1}.gg .t img{aspect-ratio:16/10}
+@media(min-width:860px){.gg{grid-template-columns:repeat(4,minmax(0,1fr))}.gg .t{grid-column:span 2}.gg .t img{aspect-ratio:2/1}}
+/* depoimentos */
+.dep{background:var(--creme)}
+.dep h2{font-size:clamp(32px,8vw,54px);margin:10px 0 28px;color:var(--navy)}
+.dl{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.dl blockquote{background:#fff;border-left:8px solid var(--mostarda);padding:22px 20px;font:500 19px/1.4 'Fraunces',serif;min-width:0}
+.dl cite{display:block;margin-top:12px;font:600 14px 'Instrument Sans';font-style:normal;color:var(--choc)}
+.dl .st{color:var(--mostarda);letter-spacing:3px;font-size:16px;display:block;margin-bottom:6px}
+@media(min-width:860px){.dl{grid-template-columns:repeat(2,minmax(0,1fr))}.dl blockquote:first-child{grid-column:1/-1}}
+/* pedido */
+.ped h2{font-size:clamp(32px,8vw,54px);margin:10px 0 12px}
+.ped .l{color:#d8dff0;margin-bottom:28px;max-width:32em}
+[data-pedido]{background:var(--navy2);border:2px solid var(--mostarda);padding:24px 20px;max-width:640px}
+[data-pedido] fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+[data-pedido] legend{font:700 22px 'Fraunces';margin-bottom:14px;padding:0;grid-column:1/-1}
+[data-pedido] fieldset label{border:2px solid #3b4a72;padding:12px 14px;display:flex;align-items:center;font-weight:500;line-height:1.2}
+[data-pedido] label:has(:checked){background:var(--mostarda);border-color:var(--mostarda);color:var(--navy2);font-weight:600}
+[data-pedido] label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+[data-pedido]>label{display:block;margin-bottom:8px;font-weight:600}
+[data-pedido] input[type=text]{background:#fff;border:2px solid #fff;padding:10px 14px;color:var(--tx);font-family:inherit;border-radius:0}
+[data-pedido] [data-msg]{margin:18px 0;padding:14px;background:rgba(255,255,255,.07);font-size:15px;color:#e8ecf7}
+[data-pedido] .btn{width:100%}
+/* dúvidas */
+.duv{background:var(--azulej)}
+.duv h2{font-size:clamp(32px,8vw,54px);margin:10px 0 24px;color:var(--navy)}
+details{background:var(--creme);border:2px solid var(--navy);margin-bottom:10px}
+summary{padding:6px 18px;font:700 19px 'Fraunces',serif;color:var(--navy)}
+summary::after{content:"+";font:600 28px 'Instrument Sans';color:var(--choc)}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 18px 18px}
+.duv .col{max-width:760px}
+/* horário */
+.hor{background:var(--navy2);color:#fff}
+.hor .g{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+.hor h2{font-size:clamp(32px,8vw,54px);margin:10px 0 20px}
+.hor table{width:100%;border-collapse:collapse}
+.hor td{padding:12px 0;border-bottom:1px solid #2c3a5f}
+.hor td:last-child{text-align:right;font-weight:600}
+.hor .fe td{color:#8e9bbd}
+.hor address{font-style:normal;font-size:20px;margin-bottom:22px}
+@media(min-width:860px){.hor .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:72px}}
+footer{background:var(--choc);color:#e9d9c0;padding:30px 0;text-align:center;font-size:14px}
+.fixo{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1)}
+.fixo.v{transform:none}
+.fixo .btn{width:100%;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+@media(min-width:860px){.fixo{left:auto;width:260px}}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+/* revisão 2026-12-20 */
+.hor .eyebrow{color:var(--mostarda)}
+body{padding-bottom:0}footer{padding-bottom:114px}
+@media(max-width:859px){.it:nth-child(4){grid-column:1/-1}.it:nth-child(4) .pic{aspect-ratio:16/11}}
+@media(min-width:860px){.top .foto{margin-right:calc((min(1120px,100vw - 2*var(--m)) - 100vw)/2)}}
+</style>
+</head>
+<body>
+
+<header class="top dark">
+ <div class="w">
+  <div class="foto" data-entra="foto"><div class="pic" style="height:100%"><img src="img/fachada.jpg" alt="Fachada do Lis Café com letreiro dourado e ripado de madeira" width="1400" height="1500" fetchpriority="high"></div></div>
+  <div class="txt">
+   <p class="lis" data-abre="0">Cafeteria · Centro de Marília</p>
+   <h1 data-abre="1">Lis <em>Café</em></h1>
+   <p class="l" data-abre="2">Café coado no método, croissant, bolo de mirtilo e uma sala de ladrilho azul para ficar sem pressa.</p>
+   <div class="bt" data-abre="3" data-cta-topo>
+    <a class="btn" data-btn href="#pedido">Monte seu pedido</a>
+    <a class="btn o" data-btn href="#cardapio">Ver o que tem</a>
+   </div>
+   <p class="sel" data-abre="4"><b>5,0</b> no Google · 166 avaliações</p>
+  </div>
+ </div>
+</header>
+<div class="chev" aria-hidden="true"></div>
+
+<section class="casa">
+ <div class="w">
+  <p class="eyebrow">A casa</p>
+  <p class="fr" data-palavras>Um café planejado em todos os detalhes: do piso em chevron ao café que sai coado na sua mesa.</p>
+  <div class="azul" data-entra="foto"><div class="pic" style="height:100%"><img src="img/ladrilho.jpg" alt="Parede de ladrilho azul e creme do salão" width="800" height="520" loading="lazy"></div></div>
+ </div>
+</section>
+
+<section class="card-s" id="cardapio">
+ <div class="w">
+  <p class="eyebrow">Na mesa</p>
+  <h2>O que a casa serve</h2>
+  <p class="sub">Toque em pedir e a mensagem já vai pronta para o WhatsApp. Valores e disponibilidade do dia vocês combinam na conversa.</p>
+  <div class="grid">
+   <article class="it larg"><div class="pic"><img src="img/coado-flow.jpg" alt="Café coado no método sobre a mesa de madeira clara" width="1200" height="900" loading="lazy"></div><div class="b"><span class="n">01</span><h3>Café coado no método</h3><p>Coado na hora, em copo de vidro, servido na xícara com pires.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514981374308?text=Oi%2C%20Lis%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20coado.%20Qual%20o%20valor%3F">Pedir este</a></div></article>
+   <article class="it"><div class="pic"><img src="img/croissant.jpg" alt="Croissant dourado no prato branco" width="1200" height="900" loading="lazy"></div><div class="b"><span class="n">02</span><h3>Croissant</h3><p>Folhado, dourado, ao lado do café.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514981374308?text=Oi%2C%20Lis%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20um%20croissant.%20Qual%20o%20valor%3F">Pedir este</a></div></article>
+   <article class="it"><div class="pic"><img src="img/bolo-real.jpg" alt="Fatia de bolo de mirtilo com duas frutas no topo" width="900" height="800" loading="lazy"></div><div class="b"><span class="n">03</span><h3>Bolo de mirtilo</h3><p>Camada branca, recheio de mirtilo e fruta fresca.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514981374308?text=Oi%2C%20Lis%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20mirtilo.%20Qual%20o%20valor%3F">Pedir este</a></div></article>
+   <article class="it"><div class="pic"><img src="img/cafe-real.jpg" alt="Xícara de café com leite no pires" width="700" height="700" loading="lazy"></div><div class="b"><span class="n">04</span><h3>Café com leite</h3><p>Na xícara branca, quentinho, para acompanhar tudo.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514981374308?text=Oi%2C%20Lis%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20com%20leite.%20Qual%20o%20valor%3F">Pedir este</a></div></article>
+   <article class="it larg"><div class="pic"><img src="img/bolo-flow.jpg" alt="Fatia de bolo de mirtilo vista de lado com garfo" width="1200" height="900" loading="lazy"></div><div class="b"><span class="n">05</span><h3>Doces e tortas da estação</h3><p>As tortas temáticas mudam com a época do ano. Pergunte o que saiu do forno.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514981374308?text=Oi%2C%20Lis%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20saber%20quais%20doces%20e%20tortas%20tem%20hoje.">Perguntar o que tem</a></div></article>
+  </div>
+ </div>
+</section>
+
+<div class="nota"><div class="w"><b>5,0</b><span>NOTA NO GOOGLE · 166 AVALIAÇÕES</span></div></div>
+
+<section class="sala dark">
+ <div class="w">
+  <p class="eyebrow">A sala</p>
+  <h2>Ladrilho azul, estofado marinho, luz quente</h2>
+  <p class="l">Cadeiras de palhinha, mesas de madeira clara e um piso em chevron que a gente reconhece de longe. Um lugar para a conversa render.</p>
+  <div class="duo">
+   <figure data-entra="foto"><div class="pic"><img src="img/sala.jpg" alt="Salão com estofado azul-marinho, ladrilho e piso chevron" width="1400" height="1867" loading="lazy"></div><figcaption>O salão</figcaption></figure>
+   <figure data-entra="foto"><div class="pic"><img src="img/canto.jpg" alt="Canto do salão com cadeira de palhinha e ladrilho" width="1400" height="1800" loading="lazy"></div><figcaption>O cantinho</figcaption></figure>
+   <figure data-entra="foto"><div class="pic"><img src="img/prateleira.jpg" alt="Prateleira de madeira iluminada com bules e xícaras" width="1400" height="1867" loading="lazy"></div><figcaption>Bules e xícaras</figcaption></figure>
+  </div>
+ </div>
+</section>
+<div class="pisoband" aria-hidden="true"><img src="img/chevron.jpg" alt="" width="1400" height="480" loading="lazy"></div>
+
+<section class="gal">
+ <div class="w">
+  <p class="eyebrow">De pertinho</p>
+  <h2>Detalhes da casa</h2>
+  <div class="gg">
+   <div class="t"><img src="img/prateleira-flow.jpg" alt="Prateleira iluminada com xícaras de porcelana e bule" width="1200" height="900" loading="lazy"></div>
+   <img src="img/croissant-real.jpg" alt="Croissant e café na mesa" width="900" height="800" loading="lazy">
+   <img src="img/prateleira-topo.jpg" alt="Louça e flores secas na prateleira" width="1400" height="1000" loading="lazy">
+   <div class="t"><img src="img/coado.jpg" alt="Café sendo coado ao lado de uma xícara" width="1400" height="1867" loading="lazy" style="object-position:50% 40%"></div>
+  </div>
+ </div>
+</section>
+
+<section class="dep">
+ <div class="w">
+  <p class="eyebrow">Quem já foi</p>
+  <h2>O que dizem no Google</h2>
+  <div class="dl">
+   <blockquote><span class="st">★★★★★</span>Depois que fui a primeira vez tive que voltar mais vezes! Ambiente agradável e tranquilo. Comida de qualidade e diferenciada, além de ter um preço super acessível. Era o café que faltava em Marília.<cite>Mell, no Google</cite></blockquote>
+   <blockquote><span class="st">★★★★★</span>Ambiente incrível e tudo de extrema qualidade. Recomendo muito!<cite>Vitor M., no Google</cite></blockquote>
+   <blockquote><span class="st">★★★★★</span>Lugar super aconchegante com bebidas e comidas de muita qualidade!<cite>Rodrigo I., no Google</cite></blockquote>
+   <blockquote><span class="st">★★★★★</span>Lugar aconchegante, comida boa, atendimento bem legal. É planejado em todos os detalhes.<cite>Alessandra A., no Google</cite></blockquote>
+   <blockquote><span class="st">★★★★★</span>Lugar muito agradável e que recebe muito bem seus clientes. Valor acessível. Nota 10!!<cite>Monica N., no Google</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="ped dark" id="pedido">
+ <div class="w">
+  <p class="eyebrow">Pedido</p>
+  <h2>Monte o seu pedido</h2>
+  <p class="l">Marque o que quer e a mensagem se escreve sozinha. É só enviar no WhatsApp.</p>
+  <form data-pedido="5514981374308" data-oi="Oi, Lis Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+   <fieldset><legend>O que vai hoje?</legend>
+    <label><input type="checkbox" value="café coado" checked>Café coado</label>
+    <label><input type="checkbox" value="café com leite">Café com leite</label>
+    <label><input type="checkbox" value="croissant">Croissant</label>
+    <label><input type="checkbox" value="bolo de mirtilo">Bolo de mirtilo</label>
+    <label><input type="checkbox" value="torta da estação">Torta da estação</label>
+   </fieldset>
+   <label for="det">Algum detalhe? (opcional)</label>
+   <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+   <p data-msg aria-live="polite">Oi, Lis Café! Vim pelo site e quero fazer um pedido.</p>
+   <a class="btn" data-btn data-envia target="_blank" rel="noopener" href="https://wa.me/5514981374308">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="duv">
+ <div class="w"><div class="col">
+  <p class="eyebrow">Dúvidas</p>
+  <h2>Antes de vir ou pedir</h2>
+  <details><summary>Como faço o pedido?</summary><p>Marque os itens em "Monte o seu pedido" ou toque em "Pedir este" em qualquer item. A conversa abre no WhatsApp da casa com a mensagem pronta.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores são passados na conversa do WhatsApp, porque o que está no balcão muda com o dia.</p></details>
+  <details><summary>Que dias e horas funciona?</summary><p>De segunda a sexta, das 8h30 às 17h30. Sábado, das 8h às 12h. Domingo fechado.</p></details>
+  <details><summary>Onde fica?</summary><p>R. Bandeirantes, 89, Centro, Marília. O mapa está logo abaixo.</p></details>
+  <details><summary>Tem entrega ou encomenda?</summary><p>Pergunte no WhatsApp. A resposta vem direto da casa.</p></details>
+  <details><summary>Qual torta tem esta semana?</summary><p>As tortas temáticas mudam com a estação. Pergunte no WhatsApp o que está saindo.</p></details>
+ </div></div>
+</section>
+
+<section class="hor">
+ <div class="w g">
+  <div>
+   <p class="eyebrow">Horário</p>
+   <h2>Quando abrimos</h2>
+   <table>
+    <tr><td>Segunda a sexta</td><td>08:30 – 17:30</td></tr>
+    <tr><td>Sábado</td><td>08:00 – 12:00</td></tr>
+    <tr class="fe"><td>Domingo</td><td>Fechado</td></tr>
+   </table>
+  </div>
+  <div>
+   <p class="eyebrow">Endereço</p>
+   <h2>Venha tomar um café</h2>
+   <address>R. Bandeirantes, 89<br>Centro, Marília - SP<br>17501-090</address>
+   <div style="display:flex;flex-direction:column;gap:12px">
+    <a class="btn" data-btn target="_blank" rel="noopener" href="https://maps.google.com/?cid=6029664263382920028">Abrir no mapa</a>
+    <a class="btn o" data-btn target="_blank" rel="noopener" href="https://wa.me/5514981374308">Chamar no WhatsApp</a>
+   </div>
+  </div>
+ </div>
+</section>
+<footer><div class="w">Lis Café · R. Bandeirantes, 89, Centro, Marília - SP</div></footer>
+
+<div class="fixo" id="fixo"><a class="btn" data-btn href="#pedido">Monte seu pedido</a></div>
+<script src="kit.js" defer></script>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('v',scrollY>innerHeight*.9)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body>
+</html>
